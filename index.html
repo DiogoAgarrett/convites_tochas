@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Convite</title>
+<style>
+  body {
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+    text-align: center;
+  }
+  a, button {
+    color: white;
+    background: none;
+    border: 1px solid white;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 18px;
+  }
+</style>
+</head>
+<body>
+
+<div id="conteudo">
+  <button onclick="proximo(1)">Clica aqui.</button>
+</div>
+
+<script>
+function proximo(n) {
+  const c = document.getElementById("conteudo");
+
+  if (n === 1) {
+    c.innerHTML = '<button onclick="proximo(2)">Tens a certeza?</button>';
+  }
+  else if (n === 2) {
+    c.innerHTML = '<button onclick="proximo(3)">Mesmo a certeza?</button>';
+  }
+  else if (n === 3) {
+    c.innerHTML = '<button onclick="proximo(4)">Isto é importante...</button>';
+  }
+  else if (n === 4) {
+    window.location.href = "COLOCA_AQUI_O_LINK_DO_GOOGLE_DRIVE";
+  }
+}
+</script>
+
+</body>
+</html>
